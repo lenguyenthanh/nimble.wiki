@@ -1,1 +1,1 @@
-* Twitter: [@lenguyenthanh](https://twitter.com/lenguyenthanh)
+Twitter: [@lenguyenthanh](https://twitter.com/lenguyenthanh)
