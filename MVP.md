@@ -13,7 +13,7 @@ For Android, We have some other definitions: (Thanks [Christian](https://twitter
 * **MVP Component(or MVP)**: A pair of View and Presenter.
 
 
-### Why MVP
+### Why MVP?
 * Avoid spaghetti code: We used to do everything in Activity and make it like a god object. It is really hard to work with.
 * Separation of Concern: Our classes are smaller and have fewer responsibility.
 * Testing: With MVP each class has each own responsibility and isolate from each other. So we can test them easily.
