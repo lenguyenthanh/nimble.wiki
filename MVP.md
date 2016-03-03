@@ -17,6 +17,7 @@ For Android, We have some other definitions: (Thanks [Christian](https://twitter
 * Avoid spaghetti code: We used to do everything in Activity and make it like a god object. It is really hard to work with.
 * Separation of Concern: Our classes are smaller and have fewer responsibility.
 * Testing: With MVP each class has each own responsibility and isolate from each other. So we can test them easily.
+* Scale and flexibility: MVP give us power to update/add/remove/reuse a feature without effect another feature by MVP composition.
 
 
 ### MVP Best Practices
@@ -42,4 +43,4 @@ With these definitions, We have some best practices below:
 
 #### Conclusion
 
-Follow MVP and its best practices, our life will definitely happier. With MVP, our classes have smaller size and become testable. In other hand, we can easy to add/remove features and by adding/removing MVP components.
+Follow MVP and its best practices, our life will definitely happier. So let's start using MVP and you will start to loving it.
