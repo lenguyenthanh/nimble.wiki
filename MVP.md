@@ -1,5 +1,5 @@
 
-## Android Model-View-Presenter(MVP) Definition
+### Android Model-View-Presenter(MVP) Definition
 MVP is a architectural pattern, and is to used mostly for front end. It has three main parts:
 * The **model** should be a simple Java object (pojo), is used to store data to present to user.
 * The **View** is used to display data to user. It should be a [passive view](http://martinfowler.com/eaaDev/PassiveScreen.html).
@@ -12,11 +12,19 @@ For Android, We have some other definitions: (Thanks [Christian](https://twitter
 * **Screen**: A screen is more a user concept, the user gets the feeling that the phone is navigating between windows, but we can represent this in Android with Activities or replacing fragments/views in the same Activity. So it depends on the perception that the user gets and usually represents all the content that you can see in the view.
 * **MVP Component(or MVP)**: A pair of View and Presenter.
 
-## MVP Best Practices
+
+### Why MVP
+* Avoid spaghetti code: We used to do everything in Activity and make it like a god object. It is really hard to work with.
+* Separation of Concern: Our classes smaller and has fewer responsibility.
+* Testing: We can test our code more easier than before.
+
+
+### MVP Best Practices
 
 With these definitions, We have some best practices below:
 
-### MVP Responsibility
+#### MVP Responsibility
+* Activity, Fragment or Android View should be treat as a dumb View.
 * View is passive view so it should only do things that Presenter tells it to do.
 * View is responsible for animation.
 * View is responsible for handle UI events and delegate them to Presenter. Presenter is responsible for processing these UI events.
@@ -24,7 +32,7 @@ With these definitions, We have some best practices below:
 * View and Presenter should not know internal implementation of each other. They should talk via interfaces.
 
 
-### MVP Composition
+#### MVP Composition
 * One View should map to one Presenter to be come a MVP component. And View usually holds the reference to its Presenter.
 * One MVP should contains only one business logic.
 * We should not map one screen as one MVP. Some time it is fine for example you treat your Splash screen as a MVP or some other simple screens.
