@@ -15,8 +15,8 @@ For Android, We have some other definitions: (Thanks [Christian](https://twitter
 
 ### Why MVP
 * Avoid spaghetti code: We used to do everything in Activity and make it like a god object. It is really hard to work with.
-* Separation of Concern: Our classes smaller and has fewer responsibility.
-* Testing: We can test our code more easier than before.
+* Separation of Concern: Our classes are smaller and have fewer responsibility.
+* Testing: With MVP each class has each own responsibility and isolate from each other. So we can test them easily.
 
 
 ### MVP Best Practices
@@ -37,4 +37,9 @@ With these definitions, We have some best practices below:
 * One MVP should contains only one business logic.
 * We should not map one screen as one MVP. Some time it is fine for example you treat your Splash screen as a MVP or some other simple screens.
 * Most of time we should separate one screen to multiple MVPs. For example, usually one screen has a Toolbar view and a content view. We can see that those views have different functionality. So we need one MVP for Toolbar view and one MVP for content view.
-* In some cass, there is a business which needs several screen to finish it works. You can image a complicated registration process, so user needs to use multiple screens to finish this process. In this case we need only one MVP for those screens. It is easy to maintain data between screens and we can reuse it on larger screen where can group those screens into one.
+* In some cass, there is a business which needs several screen to finish it works. You can image a complicated registration process, so user needs to use multiple screens to finish this process. In this case, we need only one MVP for those screens. It is easy to maintain data between screens and we can reuse it on larger screen where can group those screens into one. So that we just keep our logic from how views are implemented.
+
+
+#### Conclusion
+
+Follow MVP and its best practices, our life will definitely happier. With MVP, our classes have smaller size and become testable. In other hand, we can easy to add/remove features and by adding/removing MVP components.
